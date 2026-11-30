@@ -1,0 +1,4 @@
+# Carteira Inteligente v3
+Abra index.html no navegador. Para publicar, envie index.html e README.md à raiz do repositório e habilite GitHub Pages (main, /root). Antes de atualizar, exporte backup JSON. A chave localStorage carteira-v1 foi preservada; use a mesma URL ou importe o backup. Não publique backups. 
+
+Cadastre receitas líquidas e despesas, confirme recebimentos e pagamentos, informe CDI e Selic no simulador. No comparador, ajuste taxa, limite disponível, custo, liquidez e proteção e confirme apenas ofertas verificadas. As taxas iniciais são hipóteses, não cotações. O saldo por banco é uma fotografia manual, não um extrato. Registre aportes como saídas no orçamento e atualize a reserva sem duplicar valores. Não há integração bancária ou sincronização entre dispositivos. Simulações não são aconselhamento financeiro.
